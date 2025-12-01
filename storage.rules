@@ -1,0 +1,12 @@
+rules_version = '2';
+service firebase.storage {
+  match /b/{bucket}/o {
+    function isSignedIn() { return request.auth != null; }
+    function isAdmin() { return isSignedIn() && request.auth.token.role == 'admin'; }
+
+    match /question-audio/{quizId}/{fileName} {
+      allow read: if isAdmin() || get(/databases/(default)/documents/quizzes/$(quizId)).data.isPublished == true;
+      allow write: if isAdmin();
+    }
+  }
+}
