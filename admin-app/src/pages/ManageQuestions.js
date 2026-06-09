@@ -372,13 +372,13 @@ export default function ManageQuestions() {
                         onClick={() => startEdit(q)}
                         className="px-3 py-1.5 rounded-md text-sm bg-gray-100 hover:bg-gray-200"
                       >
-                        Edit
+                        Edits
                       </button>
                       <button
                         onClick={() => removeQuestion(q.id)}
                         className="px-3 py-1.5 rounded-md text-sm bg-red-50 text-red-700 border border-red-200 hover:bg-red-100"
                       >
-                        Delete
+                        Deletee
                       </button>
                     </div>
                   </div>

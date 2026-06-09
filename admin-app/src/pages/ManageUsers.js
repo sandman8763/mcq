@@ -130,7 +130,7 @@ export default function ManageUsers() {
                     colSpan={6}
                     className="px-4 py-10 text-center text-gray-500"
                   >
-                    No users yet. Students will appear here after signup.
+                    No users yet. Students will appear here after signups.
                   </td>
                 </tr>
               )}
