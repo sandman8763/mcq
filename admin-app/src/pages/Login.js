@@ -19,7 +19,7 @@ export default function Login() {
         navigate("/dashboard");
       } else {
         // await signOut(auth);
-        alert("Access denied: You are not an admins.");
+        alert("Access denied: You are not an adminss.");
       }
     } catch (err) {
       alert("Login failed: " + err.message);
